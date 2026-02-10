@@ -46,11 +46,11 @@
     "uuid": "^11.1.0"
   },
   "devDependencies": {
-    "@bufbuild/buf": "^1.53.0",
-    "@testing-library/jest-dom": "^6.6.3",
-    "@testing-library/react": "^16.3.0",
+    "@bufbuild/buf": "^1.65.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
     "@types/ms": "2.1.0",
-    "@types/node": "^22.14.1",
+    "@types/node": "^25.2.1",
     "@types/react": "19.1.2",
     "@types/react-dom": "19.1.2",
     "@types/tinycolor2": "1.4.3",
@@ -60,16 +60,16 @@
     "@zitadel/prettier-config": "workspace:*",
     "@zitadel/tailwind-config": "workspace:*",
     "@zitadel/tsconfig": "workspace:*",
-    "autoprefixer": "10.4.21",
-    "grpc-tools": "1.13.0",
-    "jsdom": "^26.1.0",
-    "lint-staged": "15.5.1",
+    "autoprefixer": "10.4.24",
+    "grpc-tools": "1.13.1",
+    "jsdom": "^28.0.0",
+    "lint-staged": "16.2.7",
     "make-dir-cli": "4.0.0",
-    "postcss": "8.5.3",
-    "prettier-plugin-tailwindcss": "0.6.11",
-    "sass": "^1.87.0",
-    "tailwindcss": "3.4.14",
-    "ts-proto": "^2.7.0",
-    "typescript": "^5.8.3"
+    "postcss": "8.5.6",
+    "prettier-plugin-tailwindcss": "0.7.2",
+    "sass": "^1.97.3",
+    "tailwindcss": "4.1.18",
+    "ts-proto": "^2.11.2",
+    "typescript": "^5.9.3"
   }
 }
